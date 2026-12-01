@@ -1,4 +1,4 @@
-"""Uso de la camara calibrada, sin editar calibracion.py."""
+"""Uso de la camara calibrada"""
 from pathlib import Path
 import os
 import cv2
@@ -66,7 +66,7 @@ def leer_frame(cap, mapas):
         raise RuntimeError('No se recibe imagen de la camara')
     if frame.shape[:2] != mapas[0].shape[:2]:
         raise RuntimeError('La resolucion de la camara ha cambiado')
-    # Equivalente a undistort; precalcula las tablas para todos los frames.
+    
     return cv2.remap(frame,mapas[0],mapas[1],cv2.INTER_LINEAR)
 
 

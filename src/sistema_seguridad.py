@@ -1,5 +1,5 @@
 """
-SISTEMA DE SEGURIDAD (version sencilla)
+SISTEMA DE SEGURIDAD
 
 Hay que ensenar a la camara 4 figuras en el orden correcto.
 La figura se coloca dentro del recuadro verde del centro de la pantalla.
